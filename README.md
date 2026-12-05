@@ -3,6 +3,7 @@
 [![npm](https://img.shields.io/npm/v/cueston)](https://www.npmjs.com/package/cueston)
 [![Cueston MCP connector](https://glama.ai/mcp/connectors/com.cueston/cueston/badges/score.svg)](https://glama.ai/mcp/connectors/com.cueston/cueston)
 [![CI](https://github.com/andreycretsu/cueston-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/andreycretsu/cueston-mcp/actions/workflows/ci.yml)
+[![AllMCPs Verified](https://allmcps.com/api/badge/cueston)](https://allmcps.com/mcp/cueston?verify=b941774b-f125-4266-8839-df4df2d6b811)
 
 The MCP server and command line for [Cueston](https://cueston.com), in-app guidance for SaaS web apps. An
 AI agent (Claude, ChatGPT, Cursor, VS Code, Windsurf, any MCP client) can build, check, preview and
