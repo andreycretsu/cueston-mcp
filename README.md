@@ -10,6 +10,8 @@ AI agent (Claude, ChatGPT, Cursor, VS Code, Windsurf, any MCP client) can build,
 publish product tours, tooltips, banners, checklists, surveys and announcements in your own app, and
 read how they perform.
 
+![The Cueston CLI in a terminal: npx -y cueston --version prints 0.2.1, then --help lists the commands, then tours --help lists the tour subcommands](docs/demo.gif)
+
 ## Connect
 
 **Hosted server (no install).** Add this URL as a connector and sign in with your Cueston account
